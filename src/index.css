@@ -1,0 +1,114 @@
+@import url("https://use.typekit.net/iph8blf.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: brown_sugarregular;
+  src: url("/fonts/brown_sugar_-webfont.woff2") format("woff2"),
+    url("/fonts/brown_sugar_-webfont.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+.brown-sugar {
+  font-family: brown_sugarregular, "freight-display-pro", serif;
+}
+
+.fbp-light {
+  font-family: freight-big-pro, serif;
+  font-style: normal;
+  font-weight: 300;
+}
+
+.fbp-medium {
+  font-family: freight-big-pro, serif;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.fdp-light {
+  font-family: freight-display-pro, serif;
+  font-style: normal;
+  font-weight: 300;
+}
+
+.fdp-light-italic {
+  font-family: freight-display-pro, serif;
+  font-style: italic;
+  font-weight: 300;
+}
+
+.fdp-semi-b {
+  font-family: freight-display-pro, serif;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.fdp-semi-b-italic {
+  font-family: freight-display-pro, serif;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.fdp-black {
+  font-family: freight-display-pro, serif;
+  font-style: normal;
+  font-weight: 900;
+}
+
+.ssp-light {
+  font-family: sweet-sans-pro, sans-serif;
+  font-style: normal;
+  font-weight: 300;
+}
+
+.ssp-medium {
+  font-family: sweet-sans-pro, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fff3e4;
+}
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.hide-cursor,
+.hide-cursor:hover {
+  cursor: none;
+}
+
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}

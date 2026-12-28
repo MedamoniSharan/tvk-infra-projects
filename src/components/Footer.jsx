@@ -1,0 +1,120 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+export default function Footer() {
+  return (
+    <footer className="bg-brand-black text-brand-background">
+      <div className="p-12">
+        <div>
+          <div className="mb-8 inline-block rounded-xl bg-white p-3 shadow-md">
+            <img
+              src="/brand/bvp-logo.jpeg"
+              alt="BVP Infra"
+              className="h-16 sm:h-20 w-auto object-contain"
+            />
+          </div>
+          <div className="fbp-light uppercase tracking-widest text-xl sm:text-3xl lg:text-5xl">
+            From Hyderabad to Everywhere, 🌇 <br /> Where Vision Meets Innovation 🌎
+          </div>
+
+          <div className="flex flex-row flex-wrap gap-8 lg:gap-0 my-12 [&>*]:mr-12">
+            <div>
+              <div className="fdp-black uppercase tracking-wider">Sitemap</div>
+              <br />
+              <div className="fdp-light tracking-widest">
+                <Link to="/" className="hover:opacity-75 transition-opacity">
+                  Home
+                </Link>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <Link to="/innovations" className="hover:opacity-75 transition-opacity">
+                  Services
+                </Link>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <Link to="/projects" className="hover:opacity-75 transition-opacity">
+                  Projects
+                </Link>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <Link to="/about" className="hover:opacity-75 transition-opacity">
+                  About Us
+                </Link>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <Link to="/contact" className="hover:opacity-75 transition-opacity">
+                  Contact Us
+                </Link>
+              </div>
+            </div>
+
+            <div>
+              <div className="fdp-black uppercase tracking-wider">Follow</div>
+              <br />
+              <div className="fdp-light tracking-widest">
+                <a
+                  href="https://www.facebook.com/BVPInfraHyderabad/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:opacity-75 transition-opacity"
+                >
+                  Facebook
+                </a>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <a
+                  href="https://bvpinfra.co.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:opacity-75 transition-opacity"
+                >
+                  Instagram
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <div className="fdp-black uppercase tracking-wider">Office</div>
+              <br />
+              <div className="fdp-light tracking-wider max-w-xs">
+                <div>1-98/G/38, Plot No. 37 and 38,</div>
+                <div>Luminous Spaces 1st Floor,</div>
+                <div>Serenity Square, Madhapur Village,</div>
+                <div>Hyderabad, Telangana, India - 500081</div>
+                <div className="mt-2 text-sm opacity-80">GSTIN: 36ABBFB8138N1Z3</div>
+              </div>
+            </div>
+
+            <div>
+              <div className="fdp-black uppercase tracking-wider">Contact</div>
+              <br />
+              <div className="fdp-light tracking-widest">
+                <a href="mailto:info@bvpinfra.co.in" className="hover:opacity-75 transition-opacity">
+                  info@bvpinfra.co.in
+                </a>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <a
+                  href="mailto:vinod.bodrathi@bvpinfra.co.in"
+                  className="hover:opacity-75 transition-opacity"
+                >
+                  vinod.bodrathi@bvpinfra.co.in
+                </a>
+              </div>
+              <div className="fdp-light tracking-widest mt-1">
+                <a href="tel:+919392180518" className="hover:opacity-75 transition-opacity">
+                  +91 93921 80518
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div className="fbp-light tracking-widest">© BVP INFRA 2026</div>
+          <div className="fbp-light tracking-widest text-sm mt-12">
+            BVP Infra – Office Interiors, Facility &amp; Renovation Hyderabad
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
