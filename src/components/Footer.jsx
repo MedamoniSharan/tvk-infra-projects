@@ -4,20 +4,20 @@ import { Link } from "react-router-dom";
 export default function Footer() {
   return (
     <footer className="bg-brand-black text-brand-background">
-      <div className="p-12">
+      <div className="p-6 sm:p-12">
         <div>
           <div className="mb-8 inline-block rounded-xl bg-white p-3 shadow-md">
             <img
               src="/brand/bvp-logo.jpeg"
               alt="BVP Infra"
-              className="h-16 sm:h-20 w-auto object-contain"
+              className="h-14 sm:h-20 w-auto object-contain"
             />
           </div>
           <div className="fbp-light uppercase tracking-widest text-xl sm:text-3xl lg:text-5xl">
             From Hyderabad to Everywhere, 🌇 <br /> Where Vision Meets Innovation 🌎
           </div>
 
-          <div className="flex flex-row flex-wrap gap-8 lg:gap-0 my-12 [&>*]:mr-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 my-10 sm:my-12">
             <div>
               <div className="fdp-black uppercase tracking-wider">Sitemap</div>
               <br />
@@ -93,7 +93,7 @@ export default function Footer() {
                   info@bvpinfra.co.in
                 </a>
               </div>
-              <div className="fdp-light tracking-widest">
+              <div className="fdp-light tracking-widest break-all sm:break-normal">
                 <a
                   href="mailto:vinod.bodrathi@bvpinfra.co.in"
                   className="hover:opacity-75 transition-opacity"

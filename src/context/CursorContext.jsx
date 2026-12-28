@@ -47,7 +47,7 @@ export function CursorProvider({ children }) {
     <CursorContext.Provider value={{ cursorActive, setCursorActive }}>
       <div
         ref={cursorRef}
-        className="fbp-light pointer-events-none fixed left-0 top-0 z-[60] flex h-[100px] w-[100px] items-center justify-center rounded-full bg-white text-2xl text-black shadow-lg"
+        className="fbp-light pointer-events-none fixed left-0 top-0 z-[60] hidden lg:flex h-[100px] w-[100px] items-center justify-center rounded-full bg-white text-2xl text-black shadow-lg"
       >
         View
       </div>

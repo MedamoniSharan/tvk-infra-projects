@@ -89,10 +89,10 @@ export default function Navbar() {
     >
       <div
         ref={containerRef}
-        className="absolute mx-auto h-auto w-10/12 xl:w-6/12 rounded-b-2xl py-3 text-sm tracking-widest shadow-xl"
+        className="absolute mx-auto h-auto w-11/12 sm:w-10/12 xl:w-6/12 rounded-b-2xl py-2 sm:py-3 text-sm tracking-widest shadow-xl"
         style={{ backgroundColor: "#ffffff" }}
       >
-        <div className="menu-content fbp-light flex flex-row items-center justify-between px-4">
+        <div className="menu-content fbp-light flex flex-row items-center justify-between px-3 sm:px-4">
           <div
             ref={logoRef}
             onClick={(e) => {
@@ -101,14 +101,14 @@ export default function Navbar() {
               navigate("/");
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
-            className="flex items-center gap-3 cursor-pointer select-none"
+            className="flex items-center gap-2 sm:gap-3 cursor-pointer select-none"
           >
             <img
               src="/brand/bvp-logo.jpeg"
               alt="BVP Infra"
-              className="h-14 sm:h-16 w-auto object-contain"
+              className="h-10 sm:h-14 md:h-16 w-auto object-contain"
             />
-            <span className="text-xl sm:text-2xl tracking-tight text-black">
+            <span className="text-lg sm:text-2xl tracking-tight text-black">
               <span className="fdp-black">BVP</span>{" "}
               <span className="fbp-light text-neutral-600">Infra</span>
             </span>
@@ -141,8 +141,8 @@ export default function Navbar() {
         </div>
 
         <div ref={linkSectionRef} className="link-section overflow-hidden" style={{ height: 0 }}>
-          <div className="content fdp-light-italic h-auto px-12 py-6 sm:py-12">
-            <div className="links h-auto text-3xl sm:text-4xl md:text-6xl tracking-wide text-white [&>*]:my-6 [&>*]:cursor-pointer [&>*]:justify-center">
+          <div className="content fdp-light-italic h-auto px-6 sm:px-12 py-4 sm:py-12">
+            <div className="links h-auto text-2xl sm:text-4xl md:text-6xl tracking-wide text-white [&>*]:my-4 sm:[&>*]:my-6 [&>*]:cursor-pointer [&>*]:justify-center">
               {NAV_ITEMS.map((item) => {
                 const isActive =
                   item.to === "/"

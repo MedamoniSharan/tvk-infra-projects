@@ -67,16 +67,16 @@ export default function SubPage({ pageKey }) {
   }, [pageKey]);
 
   return (
-    <div ref={containerRef} className="min-h-screen bg-brand-background pt-36 pb-24 px-6 md:px-12">
+    <div ref={containerRef} className="min-h-screen bg-brand-background pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 md:px-12">
       <div className="max-w-6xl mx-auto text-center">
-        <div className="subpage-reveal fbp-light uppercase tracking-[1rem] text-sm mb-8">
+        <div className="subpage-reveal fbp-light uppercase tracking-[0.4rem] sm:tracking-[1rem] text-xs sm:text-sm mb-6 sm:mb-8">
           {meta.eyebrow}
         </div>
-        <h1 className="subpage-reveal fbp-light text-5xl sm:text-7xl mb-6">
+        <h1 className="subpage-reveal fbp-light text-4xl sm:text-5xl md:text-7xl mb-6">
           {meta.title} <br />
           <span className="fdp-light-italic">{meta.italic}</span>
         </h1>
-        <p className="subpage-reveal fdp-light text-xl sm:text-2xl max-w-3xl mx-auto mb-16">
+        <p className="subpage-reveal fdp-light text-lg sm:text-2xl max-w-3xl mx-auto mb-12 sm:mb-16">
           {meta.description}
         </p>
       </div>
@@ -92,7 +92,7 @@ export default function SubPage({ pageKey }) {
                 onMouseLeave={() => setCursorActive(false)}
                 className="w-full aspect-[3/4] rounded-2xl object-cover cursor-none"
               />
-              <div className="brown-sugar text-[7vw] h-[8vw] my-3">{project.title}</div>
+              <div className="brown-sugar text-5xl sm:text-[7vw] sm:h-[8vw] my-3">{project.title}</div>
               <div className="fdp-light text-lg">{project.subtitle}</div>
             </div>
           ))}
