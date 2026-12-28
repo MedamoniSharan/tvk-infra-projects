@@ -1,55 +1,23 @@
 export const FLOATING_QUOTE_IMAGES = [
   {
     src: "https://d10e61ktwxmsiz.cloudfront.net/img1_dcd99cc044.jpg",
-    posClass: "left-12 top-[5%]",
+    posClass: "left-6 sm:left-12 top-[6%]",
   },
   {
     src: "https://d10e61ktwxmsiz.cloudfront.net/12_67915e7c28.jpg",
-    posClass: "right-[15vw] top-[10%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/11_3ba2d5fbf0.jpg",
-    posClass: "left-[15vw] top-[20%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/img2_20011291a7.jpg",
-    posClass: "right-[10vw] top-[25%]",
+    posClass: "right-6 sm:right-[14vw] top-[26%]",
   },
   {
     src: "https://d10e61ktwxmsiz.cloudfront.net/img3_b35ebd1249.jpg",
-    posClass: "left-[10vw] top-[35%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/img4_f72bd03c87.jpg",
-    posClass: "right-[50vw] top-[45%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/6_2668bfe995.jpg",
-    posClass: "left-[15vw] top-[55%]",
+    posClass: "left-6 sm:left-[12vw] top-[48%]",
   },
   {
     src: "https://d10e61ktwxmsiz.cloudfront.net/7_72401ac27d.jpg",
-    posClass: "right-[5vw] top-[65%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/img5_d8775de0fd.jpg",
-    posClass: "left-[15vw] top-[70%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/img6_cc6fef8fa0.jpg",
-    posClass: "right-[25vw] top-[75%]",
+    posClass: "right-6 sm:right-[10vw] top-[70%]",
   },
   {
     src: "https://d10e61ktwxmsiz.cloudfront.net/img11_1e3e5eb340.jpg",
-    posClass: "left-12 top-[85%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/img12_e39319e081.jpg",
-    posClass: "right-[15vw] top-[90%]",
-  },
-  {
-    src: "https://d10e61ktwxmsiz.cloudfront.net/img13_def8c94749.jpg",
-    posClass: "left-[15vw] top-[95%]",
+    posClass: "left-6 sm:left-[14vw] top-[88%]",
   },
 ];
 

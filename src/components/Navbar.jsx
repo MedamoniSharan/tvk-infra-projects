@@ -94,19 +94,24 @@ export default function Navbar() {
       >
         <div className="menu-content fbp-light flex flex-row items-center justify-between px-4">
           <div
+            ref={logoRef}
             onClick={(e) => {
               e.stopPropagation();
               setMenuVisible(false);
               navigate("/");
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
+            className="flex items-center gap-3 cursor-pointer select-none"
           >
             <img
-              ref={logoRef}
               src="/brand/bvp-logo.jpeg"
               alt="BVP Infra"
-              className="h-14 sm:h-16 w-auto object-contain cursor-pointer"
+              className="h-14 sm:h-16 w-auto object-contain"
             />
+            <span className="text-xl sm:text-2xl tracking-tight text-black">
+              <span className="fdp-black">BVP</span>{" "}
+              <span className="fbp-light text-neutral-600">Infra</span>
+            </span>
           </div>
           <div
             className="p-3 cursor-pointer"

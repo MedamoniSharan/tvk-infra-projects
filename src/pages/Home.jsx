@@ -347,7 +347,7 @@ export default function Home() {
             <div ref={quote1ContainerRef} className="h-[300vh]">
               <div
                 ref={quote1Ref}
-                className="sticky top-1/2 ml-auto mr-auto w-10/12 -translate-y-1/2 transform sm:w-1/2"
+                className="sticky top-1/2 z-30 ml-auto mr-auto w-10/12 -translate-y-1/2 transform sm:w-1/2"
               >
                 <div className="fbp-medium z-30 ml-auto mr-auto w-full text-center text-4xl uppercase sm:text-5xl">
                   “With BVP Infra, you don't just build spaces—you create lasting impressions."
@@ -361,7 +361,7 @@ export default function Home() {
             <div ref={quote2ContainerRef} className="h-[500vh]">
               <div
                 ref={quote2Ref}
-                className="sticky top-1/2 ml-auto mr-auto w-10/12 -translate-y-1/2 transform sm:w-1/2"
+                className="sticky top-1/2 z-30 ml-auto mr-auto w-10/12 -translate-y-1/2 transform sm:w-1/2"
               >
                 <div className="fbp-medium w-full text-center text-5xl uppercase">
                   Where vision meets{" "}
