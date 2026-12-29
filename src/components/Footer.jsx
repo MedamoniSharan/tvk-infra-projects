@@ -9,12 +9,12 @@ export default function Footer() {
           <div className="mb-8 inline-block rounded-xl bg-white p-3 shadow-md">
             <img
               src="/brand/bvp-logo.jpeg"
-              alt="BVP Infra"
+              alt="BVP Turnkey Projects"
               className="h-14 sm:h-20 w-auto object-contain"
             />
           </div>
           <div className="fbp-light uppercase tracking-widest text-xl sm:text-3xl lg:text-5xl">
-            From Hyderabad to Everywhere, 🌇 <br /> Where Vision Meets Innovation 🌎
+            End-to-End Office Renovation, 🌇 <br /> Corporate Interiors in Hyderabad 🏢
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 my-10 sm:my-12">
@@ -28,7 +28,7 @@ export default function Footer() {
               </div>
               <div className="fdp-light tracking-widest">
                 <Link to="/innovations" className="hover:opacity-75 transition-opacity">
-                  Services
+                  Turnkey Services
                 </Link>
               </div>
               <div className="fdp-light tracking-widest">
@@ -109,9 +109,9 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="fbp-light tracking-widest">© BVP INFRA 2026</div>
+          <div className="fbp-light tracking-widest">© BVP TURNKEY PROJECTS 2026</div>
           <div className="fbp-light tracking-widest text-sm mt-12">
-            BVP Infra – Office Interiors, Facility &amp; Renovation Hyderabad
+            BVP Turnkey Projects — Corporate Office Design &amp; Build (A BVP Infra Group Company)
           </div>
         </div>
       </div>

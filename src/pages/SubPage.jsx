@@ -8,42 +8,42 @@ const PAGE_COPY = {
   projects: {
     eyebrow: "Portfolio",
     title: "Selected Works",
-    italic: "Workplace Solutions",
+    italic: "Office Design & Build",
     description:
-      "BVP Infra transforms workplaces with corporate space design, office renovation, and turnkey facility solutions across Hyderabad.",
+      "BVP Turnkey Projects delivers end-to-end corporate office renovation and interior fit-outs across Hyderabad.",
   },
   innovations: {
-    eyebrow: "Our Services",
-    title: "Building the Future:",
-    italic: "Where Vision Meets Innovation",
+    eyebrow: "Turnkey Services",
+    title: "End-to-End Office",
+    italic: "Renovation & Interiors",
     description:
-      "Corporate space transformation, office renovation & remodeling, turnkey corporate services, facilities services, and AV & networking.",
+      "From bare-shell planning, civil works, and MEP to custom joinery, acoustic cabins, lighting, and turnkey handover.",
   },
   gallery: {
     eyebrow: "Gallery",
-    title: "Dynamic Spaces",
-    italic: "Built for Productivity",
+    title: "Corporate Interiors",
+    italic: "Built to Inspire",
     description:
-      "Explore modern, flexible corporate environments crafted with quality, transparency, and collaboration.",
+      "Explore modern workstations, executive suites, boardrooms, and collaborative lounges crafted by BVP Turnkey Projects.",
   },
   press: {
-    eyebrow: "AV & Networking",
-    title: "Smart Infrastructure",
-    italic: "Connected Workplaces",
+    eyebrow: "Interiors",
+    title: "Design & Build",
+    italic: "Single-Point Execution",
     description:
-      "Integrated audio-visual systems, structured networking, and intelligent building operations for modern offices in Hyderabad.",
+      "Seamless coordination across architecture, interiors, electrical, HVAC, and modular furniture—delivered on schedule.",
   },
   about: {
     eyebrow: "About Us",
-    title: "BVP Infra",
-    italic: "Quality, Transparency & Collaboration",
+    title: "BVP Turnkey Projects",
+    italic: "A BVP Infra Group Company",
     description:
-      "Every project presents unique challenges and possibilities, but at BVP Infra, our expertise ensures a smooth journey from concept to completion.",
+      "While BVP Infra serves as an all-services infrastructure provider, BVP Turnkey focuses exclusively on end-to-end office renovation and corporate interiors.",
   },
   contact: {
     eyebrow: "Let's Get Started",
-    title: "Contact BVP Infra",
-    italic: "Hyderabad Office",
+    title: "Contact BVP Turnkey",
+    italic: "Hyderabad Studio",
     description:
       "1-98/G/38, Plot No. 37 & 38, Luminous Spaces 1st Floor, Serenity Square, Madhapur Village, Hyderabad, Telangana 500081 • +91 93921 80518 • info@bvpinfra.co.in",
   },

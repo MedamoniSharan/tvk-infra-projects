@@ -5,11 +5,11 @@ import gsap from "gsap";
 const NAV_ITEMS = [
   { num: "01. ", label: "Home", to: "/" },
   { num: "02. ", label: "Projects", to: "/projects" },
-  { num: "03. ", label: "Services", to: "/innovations" },
+  { num: "03. ", label: "Turnkey", to: "/innovations" },
   { num: "04. ", label: "Gallery", to: "/gallery" },
-  { num: "05. ", label: "AV & Net", to: "/press" },
+  { num: "05. ", label: "Interiors", to: "/press" },
   { num: "06. ", label: "About", to: "/about" },
-  { num: "07. ", label: "Facilities", to: "/innovations" },
+  { num: "07. ", label: "Renovation", to: "/innovations" },
   { num: "08. ", label: "Contact", to: "/contact" },
 ];
 
@@ -105,12 +105,12 @@ export default function Navbar() {
           >
             <img
               src="/brand/bvp-logo.jpeg"
-              alt="BVP Infra"
+              alt="BVP Turnkey Projects"
               className="h-10 sm:h-14 md:h-16 w-auto object-contain"
             />
             <span className="text-lg sm:text-2xl tracking-tight text-black">
               <span className="fdp-black">BVP</span>{" "}
-              <span className="fbp-light text-neutral-600">Infra</span>
+              <span className="fbp-light text-neutral-600">Turnkey</span>
             </span>
           </div>
           <div

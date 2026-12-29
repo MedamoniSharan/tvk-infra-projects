@@ -310,14 +310,14 @@ export default function Home() {
           className="z-20 flex h-full w-full flex-col items-center justify-center px-4 text-center text-white"
         >
           <div className="fbp-light text-xs sm:text-xl uppercase tracking-[0.4rem] sm:tracking-[1rem] xl:tracking-[1.5rem] mb-4 sm:mb-2">
-            BVP Infra — Hyderabad
+            BVP Turnkey Projects — Hyderabad
           </div>
           <div className="fbp-medium ml-auto mr-auto w-11/12 text-[9.5vw] uppercase leading-[1.05em] sm:text-6xl sm:leading-[9vw] md:text-7xl lg:text-7xl">
-            Transforming workplace
+            End-to-end office
             <br />
-            concepts <span className="fdp-light-italic lowercase">into</span> dynamic
+            renovation <span className="fdp-light-italic lowercase">&amp;</span> corporate
             <br />
-            spaces.
+            interiors.
           </div>
         </div>
 
@@ -350,10 +350,10 @@ export default function Home() {
                 className="sticky top-1/2 z-30 ml-auto mr-auto w-11/12 -translate-y-1/2 transform px-4 sm:w-1/2"
               >
                 <div className="fbp-medium z-30 ml-auto mr-auto w-full text-center text-2xl uppercase sm:text-4xl md:text-5xl">
-                  “With BVP Infra, you don't just build spaces—you create lasting impressions."
+                  “From bare shell to ready-to-move corporate offices—built on time, on budget, and without compromise."
                 </div>
                 <div className="fdp-light w-full text-center text-xs sm:text-xl mt-2">
-                  - BVP Infra • Madhapur, Hyderabad
+                  - BVP Turnkey Projects • Madhapur, Hyderabad
                 </div>
               </div>
             </div>
@@ -364,8 +364,8 @@ export default function Home() {
                 className="sticky top-1/2 z-30 ml-auto mr-auto w-11/12 -translate-y-1/2 transform px-4 sm:w-1/2"
               >
                 <div className="fbp-medium w-full text-center text-3xl sm:text-5xl uppercase">
-                  Where vision meets{" "}
-                  <span className="fdp-light-italic lowercase">innovation</span> today.
+                  Corporate office design{" "}
+                  <span className="fdp-light-italic lowercase">&amp;</span> build, perfected.
                 </div>
               </div>
             </div>
@@ -419,34 +419,33 @@ export default function Home() {
 
         <div className="flex flex-col items-center justify-center z-30">
           <div className="fbp-light uppercase tracking-[0.5rem] sm:tracking-[1rem] my-20 sm:my-36 text-sm sm:text-base">
-            Our Solutions
+            Turnkey Execution
           </div>
           <div className="fbp-light text-center text-3xl sm:text-5xl md:text-7xl z-10 mx-4 sm:mx-12">
-            A smooth journey, <br />
-            <span className="fdp-light-italic">from</span> concept
-            <span className="fdp-light-italic"> to</span> completion.
+            End-to-end office renovation, <br />
+            <span className="fdp-light-italic">from</span> bare shell
+            <span className="fdp-light-italic"> to</span> handover.
           </div>
 
           <div className="mt-16 sm:mt-24 flex w-full flex-col items-center justify-center">
             <div className="fdp-light w-11/12 indent-4 sm:indent-8 text-xl sm:w-8/12 lg:w-5/12 sm:text-3xl lg:text-5xl">
               <div>
-                Every project presents unique challenges and possibilities, but at{" "}
-                <span className="fdp-light-italic">BVP Infra</span>, our expertise ensures a
-                smooth journey with{" "}
-                <span className="fdp-light-italic">quality, transparency, and collaboration</span>.
+                As a dedicated{" "}
+                <span className="fdp-light-italic">corporate office design &amp; build</span>{" "}
+                specialist, <span className="fdp-light-italic">BVP Turnkey</span> manages every
+                phase of office renovation and interior fit-outs under a single roof.
               </div>
               <br />
               <div>
-                Our streamlined approach guarantees{" "}
-                <span className="fdp-light-italic">efficiency</span>,{" "}
-                <span className="fdp-light-italic">precision</span>, and{" "}
-                <span className="fdp-light-italic">innovation</span> — from stakeholder relations
-                and location analysis to space planning and property development.
+                From <span className="fdp-light-italic">space planning</span> and{" "}
+                <span className="fdp-light-italic">3D interior concepts</span> to civil works,
+                acoustic partitions, MEP, lighting, and custom joinery—we deliver precision without
+                multi-vendor friction.
               </div>
               <br />
               <div className="mb-12">
-                Pioneering excellence in infrastructure solutions, we craft workplaces where
-                productivity<span className="fdp-light-italic"> thrives</span>."
+                Backed by BVP Infra, we transform workspaces into high-performance offices where
+                teams<span className="fdp-light-italic"> thrive</span>."
               </div>
             </div>
 
@@ -491,7 +490,7 @@ export default function Home() {
                 ref={studioMarqueeRef}
                 className="pointer-events-none flex h-full items-center justify-center"
               >
-                BVP Infra - BVP Infra - BVP Infra -
+                BVP Turnkey - BVP Turnkey - BVP Turnkey -
               </div>
             </div>
 
@@ -520,13 +519,13 @@ export default function Home() {
       {/* 6. SERVICES / INNOVATIONS SECTION */}
       <div className="flex min-h-screen flex-col items-center justify-center overflow-hidden">
         <div className="fbp-light py-16 sm:py-24 uppercase tracking-[0.5rem] sm:tracking-[1rem] md:py-36 text-sm sm:text-base">
-          What We Offer
+          Turnkey Services
         </div>
 
         <div className="flex min-h-screen flex-col justify-center w-full">
           <div className="fbp-light mx-auto text-center text-3xl sm:text-5xl md:text-7xl px-4">
-            <div>Building the Future: </div>
-            <div className="fdp-light-italic">BVP Infra’s Expertise</div>
+            <div>End-to-End Office </div>
+            <div className="fdp-light-italic">Design &amp; Build</div>
           </div>
 
           <div
@@ -539,16 +538,16 @@ export default function Home() {
           </div>
 
           <div className="fdp-light mx-auto w-11/12 indent-4 sm:indent-8 text-xl sm:w-8/12 sm:pt-24 sm:text-3xl md:w-8/12 lg:text-5xl">
-            BVP Infra specializes in designing{" "}
-            <span className="fdp-light-italic">dynamic spaces</span>, transforming{" "}
-            <span className="fdp-light-italic">workplaces</span>, and delivering top-tier{" "}
-            <span className="fdp-light-italic">maintenance solutions</span> across Hyderabad.
+            BVP Turnkey specializes in{" "}
+            <span className="fdp-light-italic">corporate office interiors</span> and{" "}
+            <span className="fdp-light-italic">end-to-end office renovation</span> across
+            Hyderabad.
             <br />
             <br />
             <div className="indent-4 sm:indent-8">
-              Welcome to <span className="fdp-light-italic">turnkey corporate interiors</span>,{" "}
-              <span className="fdp-light-italic">AV &amp; networking</span>, and{" "}
-              <span className="fdp-light-italic">facilities excellence</span>.
+              One dedicated partner for{" "}
+              <span className="fdp-light-italic">design, civil, MEP, furniture</span>, and{" "}
+              <span className="fdp-light-italic">on-time handover</span>.
             </div>
           </div>
 
@@ -563,7 +562,7 @@ export default function Home() {
                     I.
                   </div>
                   <div className="uppercase text-center xl:text-left">
-                    Corporate Space Transformation
+                    Corporate Office Interiors
                   </div>
                 </div>
                 <div
@@ -615,7 +614,7 @@ export default function Home() {
                     II.
                   </div>
                   <div className="text-center xl:text-left uppercase">
-                    Office Renovation &amp; Remodeling
+                    End-to-End Office Renovation
                   </div>
                 </div>
               </div>
@@ -631,7 +630,7 @@ export default function Home() {
                     III.
                   </div>
                   <div className="text-center uppercase xl:text-left">
-                    Facility Management &amp; Maintenance
+                    Design &amp; Build Turnkey
                   </div>
                 </div>
                 <div
@@ -705,10 +704,10 @@ export default function Home() {
       {/* 8. SELECTED WORKS */}
       <div>
         <div className="fbp-light my-20 sm:my-36 text-center uppercase tracking-[0.5rem] sm:tracking-[1rem] text-sm sm:text-base">
-          Our Solutions
+          Turnkey Expertise
         </div>
         <div className="fbp-light mx-auto text-center text-3xl sm:text-5xl md:text-7xl px-4">
-          The Pinnacle of <br /> <span className="fdp-light-italic">Workplace Solutions</span>
+          Crafted for Modern <br /> <span className="fdp-light-italic">Corporate Workspaces</span>
         </div>
 
         <div
@@ -769,19 +768,18 @@ export default function Home() {
         <div className="mx-auto flex w-11/12 flex-col-reverse items-center justify-between lg:flex-row">
           <div className="flex flex-col lg:w-7/12 xl:w-7/12">
             <div className="fdp-semi-b text-3xl sm:text-6xl lg:text-7xl">
-              Build <span className="fdp-light-italic">smarter</span> spaces
+              Design <span className="fdp-light-italic">smarter</span> offices
             </div>
             <div className="ssp-light mt-4 text-sm sm:text-base">
-              Elevate your corporate workspace with BVP Infra insights—your gateway to modern office
-              interiors, turnkey renovation trends, AV &amp; networking upgrades, and facility
-              management best practices in Hyderabad. Subscribe now to transform your workplace into
-              a hub of productivity and style.
+              Stay updated with BVP Turnkey Projects—discover corporate office renovation case
+              studies, ergonomic interior concepts, acoustic design ideas, and turnkey build
+              insights from our Hyderabad studio.
             </div>
             <div className="ssp-medium mt-8 sm:mt-12">Enter your email:</div>
             <div className="flex flex-col xl:block">
               {newsletterDone ? (
                 <div className="mt-6 text-xl fdp-light-italic text-[#fff3e4]">
-                  Thank you for subscribing to BVP Infra.
+                  Thank you for subscribing to BVP Turnkey Projects.
                 </div>
               ) : (
                 <form onSubmit={handleNewsletterSubmit}>
@@ -838,7 +836,7 @@ export default function Home() {
               </div>
               {contactDone ? (
                 <div className="mt-6 text-2xl fdp-light-italic">
-                  Thank you, {contactForm.name}. Our BVP Infra team will be in touch shortly.
+                  Thank you, {contactForm.name}. Our BVP Turnkey team will be in touch shortly.
                 </div>
               ) : (
                 <form
@@ -892,7 +890,7 @@ export default function Home() {
                           setContactForm({ ...contactForm, agreed: e.target.checked })
                         }
                       />
-                      <div className="pl-2">I agree to be contacted by BVP Infra</div>
+                      <div className="pl-2">I agree to be contacted by BVP Turnkey Projects</div>
                     </label>
                     <div>
                       <button
