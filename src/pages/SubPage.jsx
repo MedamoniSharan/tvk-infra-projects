@@ -36,9 +36,9 @@ const PAGE_COPY = {
   about: {
     eyebrow: "About Us",
     title: "BVP Turnkey Projects",
-    italic: "A BVP Infra Group Company",
+    italic: "Corporate Office Design & Build",
     description:
-      "While BVP Infra serves as an all-services infrastructure provider, BVP Turnkey focuses exclusively on end-to-end office renovation and corporate interiors.",
+      "BVP Turnkey Projects specializes in end-to-end office renovation works and corporate interiors—delivering seamless design, execution, and handover.",
   },
   contact: {
     eyebrow: "Let's Get Started",
@@ -105,7 +105,7 @@ export default function SubPage({ pageKey }) {
             <div key={i} className="subpage-reveal overflow-hidden rounded-2xl">
               <img
                 src={img.src}
-                alt="BVP Infra Gallery"
+                alt="BVP Turnkey Projects Gallery"
                 onMouseEnter={() => setCursorActive(true)}
                 onMouseLeave={() => setCursorActive(false)}
                 className="w-full aspect-[3/4] object-cover cursor-none hover:scale-105 transition-transform duration-700"

@@ -111,7 +111,7 @@ export default function Footer() {
 
           <div className="fbp-light tracking-widest">© BVP TURNKEY PROJECTS 2026</div>
           <div className="fbp-light tracking-widest text-sm mt-12">
-            BVP Turnkey Projects — Corporate Office Design &amp; Build (A BVP Infra Group Company)
+            BVP Turnkey Projects — Corporate Office Design &amp; Build
           </div>
         </div>
       </div>

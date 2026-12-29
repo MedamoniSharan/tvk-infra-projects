@@ -324,7 +324,7 @@ export default function Home() {
         <div className="absolute z-0 h-full sm:h-screen w-full overflow-hidden rounded-b-[4rem] sm:rounded-b-[10rem] brightness-50">
           <img
             src="https://d10e61ktwxmsiz.cloudfront.net/lander_2025_nofx_ce7ff7ec8b.jpg"
-            alt="BVP Infra Hero"
+            alt="BVP Turnkey Projects Hero"
             className="h-full w-full object-cover"
           />
         </div>
@@ -338,7 +338,7 @@ export default function Home() {
             ref={(el) => (floatingImgRefs.current[idx] = el)}
             className={`z-10 absolute ${img.posClass}`}
           >
-            <img src={img.src} alt="BVP Infra Space" loading="lazy" className="w-28 sm:w-48 shadow-sm" />
+            <img src={img.src} alt="BVP Turnkey Projects Space" loading="lazy" className="w-28 sm:w-48 shadow-sm" />
           </div>
         ))}
 
@@ -444,7 +444,7 @@ export default function Home() {
               </div>
               <br />
               <div className="mb-12">
-                Backed by BVP Infra, we transform workspaces into high-performance offices where
+                At BVP Turnkey Projects, we transform workspaces into high-performance offices where
                 teams<span className="fdp-light-italic"> thrive</span>."
               </div>
             </div>
@@ -462,7 +462,7 @@ export default function Home() {
               >
                 <img
                   src="https://d10e61ktwxmsiz.cloudfront.net/kim_door_crop_30830ab3a6.jpg"
-                  alt="BVP Infra Studio"
+                  alt="BVP Turnkey Projects Studio"
                   loading="lazy"
                   className="w-full h-auto"
                 />
@@ -506,7 +506,7 @@ export default function Home() {
               >
                 <img
                   src="https://d10e61ktwxmsiz.cloudfront.net/office_walking_96529cd01c.jpg"
-                  alt="BVP Infra Office"
+                  alt="BVP Turnkey Projects Office"
                   loading="lazy"
                   className="pointer-events-none w-full"
                 />
@@ -691,7 +691,7 @@ export default function Home() {
               >
                 <img
                   src="https://d10e61ktwxmsiz.cloudfront.net/wilson_avee_ef3bd57b76.jpg"
-                  alt="BVP Infra Project"
+                  alt="BVP Turnkey Projects"
                   loading="lazy"
                   className="pointer-events-none w-full"
                 />
@@ -804,7 +804,7 @@ export default function Home() {
           <div className="hidden lg:block mb-12 lg:mb-0 lg:w-4/12">
             <img
               src="https://d10e61ktwxmsiz.cloudfront.net/board_1_4a29b96b73.jpg"
-              alt="BVP Infra Materials"
+              alt="BVP Turnkey Projects Materials"
               loading="lazy"
               className="mx-auto"
             />
@@ -823,7 +823,7 @@ export default function Home() {
               <div className="flex w-full items-center justify-center">
                 <img
                   src="https://d10e61ktwxmsiz.cloudfront.net/postcard_d887e76a3e.jpg"
-                  alt="BVP Infra Contact"
+                  alt="BVP Turnkey Projects Contact"
                   loading="lazy"
                   className="lg:w-8/12 h-full w-full object-contain"
                 />

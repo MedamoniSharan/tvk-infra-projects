@@ -108,9 +108,9 @@ export default function Navbar() {
               alt="BVP Turnkey Projects"
               className="h-10 sm:h-14 md:h-16 w-auto object-contain"
             />
-            <span className="text-lg sm:text-2xl tracking-tight text-black">
+            <span className="text-base sm:text-xl md:text-2xl tracking-tight text-black">
               <span className="fdp-black">BVP</span>{" "}
-              <span className="fbp-light text-neutral-600">Turnkey</span>
+              <span className="fbp-light text-neutral-600">Turnkey Projects</span>
             </span>
           </div>
           <div
