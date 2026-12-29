@@ -2,7 +2,13 @@ import React, { useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import gsap from "gsap";
 import { useCursor } from "../context/CursorContext";
-import { EXPERIENCE_IMAGES, FLOATING_QUOTE_IMAGES, PROJECTS } from "../data/siteData";
+import {
+  CLIENT_LOGOS,
+  EXPERIENCE_IMAGES,
+  FLOATING_QUOTE_IMAGES,
+  HERO_OFFICE_IMAGE,
+  PROJECTS,
+} from "../data/siteData";
 
 const PAGE_COPY = {
   projects: {
@@ -10,7 +16,7 @@ const PAGE_COPY = {
     title: "Turnkey Projects",
     italic: "IT & Corporate Offices",
     description:
-      "BVP Turnkey Projects Pvt Ltd executes IT and commercial office projects (like Wipro, Infosys, Accenture)—delivering end-to-end renovation and corporate interiors.",
+      "BVP Turnkey Projects Pvt Ltd executes IT and commercial office projects—delivering ODCs, conference rooms, cafeterias, pantries, commercial flooring, and false ceilings.",
   },
   innovations: {
     eyebrow: "Turnkey Works",
@@ -22,16 +28,16 @@ const PAGE_COPY = {
   gallery: {
     eyebrow: "Gallery",
     title: "IT & Commercial Interiors",
-    italic: "Engineered for Scale",
+    italic: "ODC, Conference, Pantry & Ceilings",
     description:
-      "Explore corporate workstations, executive cabins, boardrooms, and enterprise tech offices executed by BVP Turnkey Projects Pvt Ltd.",
+      "Explore corporate ODCs, glass conference suites, cafeterias, pantries, acoustic ceilings, and commercial flooring executed by BVP Turnkey Projects Pvt Ltd.",
   },
   press: {
     eyebrow: "Space Planning & Design",
     title: "Design & Execution",
     italic: "IT & Commercial Only",
     description:
-      "Specialized exclusively in IT and commercial office environments—combining ergonomic space planning, design, MEP, and turnkey execution.",
+      "Specialized exclusively in IT and commercial office environments—combining ergonomic space planning, design, MEP, flooring, ceilings, and turnkey execution.",
   },
   about: {
     eyebrow: "About Us",
@@ -67,7 +73,10 @@ export default function SubPage({ pageKey }) {
   }, [pageKey]);
 
   return (
-    <div ref={containerRef} className="min-h-screen bg-brand-background pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 md:px-12">
+    <div
+      ref={containerRef}
+      className="min-h-screen bg-brand-background pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6 md:px-12"
+    >
       <div className="max-w-6xl mx-auto text-center">
         <div className="subpage-reveal fbp-light uppercase tracking-[0.4rem] sm:tracking-[1rem] text-xs sm:text-sm mb-6 sm:mb-8">
           {meta.eyebrow}
@@ -92,7 +101,9 @@ export default function SubPage({ pageKey }) {
                 onMouseLeave={() => setCursorActive(false)}
                 className="w-full aspect-[3/4] rounded-2xl object-cover cursor-none"
               />
-              <div className="brown-sugar text-5xl sm:text-[7vw] sm:h-[8vw] my-3">{project.title}</div>
+              <div className="brown-sugar text-5xl sm:text-[7vw] sm:h-[8vw] my-3">
+                {project.title}
+              </div>
               <div className="fdp-light text-lg">{project.subtitle}</div>
             </div>
           ))}
@@ -101,11 +112,11 @@ export default function SubPage({ pageKey }) {
 
       {pageKey === "gallery" && (
         <div className="mx-auto w-11/12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {[...EXPERIENCE_IMAGES, ...FLOATING_QUOTE_IMAGES.slice(0, 5)].map((img, i) => (
+          {[...EXPERIENCE_IMAGES, ...FLOATING_QUOTE_IMAGES].map((img, i) => (
             <div key={i} className="subpage-reveal overflow-hidden rounded-2xl">
               <img
                 src={img.src}
-                alt="BVP Turnkey Projects Gallery"
+                alt={img.alt}
                 onMouseEnter={() => setCursorActive(true)}
                 onMouseLeave={() => setCursorActive(false)}
                 className="w-full aspect-[3/4] object-cover cursor-none hover:scale-105 transition-transform duration-700"
@@ -124,19 +135,21 @@ export default function SubPage({ pageKey }) {
             <img
               src={
                 pageKey === "about"
-                  ? "https://d10e61ktwxmsiz.cloudfront.net/kim_door_crop_30830ab3a6.jpg"
+                  ? "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
                   : pageKey === "contact"
-                  ? "https://d10e61ktwxmsiz.cloudfront.net/postcard_d887e76a3e.jpg"
-                  : "https://d10e61ktwxmsiz.cloudfront.net/office_walking_96529cd01c.jpg"
+                  ? HERO_OFFICE_IMAGE
+                  : "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
               }
               alt={meta.title}
-              className="w-full rounded-2xl object-cover shadow-md"
+              className="w-full rounded-2xl object-cover shadow-md aspect-[4/3]"
             />
             <div className="fdp-light text-2xl leading-relaxed space-y-6">
               <p>
-                Our streamlined approach guarantees{" "}
-                <span className="fdp-light-italic">efficiency, precision, and innovation</span> at
-                every stage — from stakeholder relations and space planning to final delivery.
+                From <span className="fdp-light-italic">office ODCs and conference rooms</span> to{" "}
+                <span className="fdp-light-italic">
+                  pantries, cafeterias, commercial flooring, and acoustic ceilings
+                </span>
+                —we deliver complete IT &amp; commercial turnkey execution.
               </p>
               <button
                 onClick={() => navigate("/")}
@@ -145,6 +158,28 @@ export default function SubPage({ pageKey }) {
                 Back to Home
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {(pageKey === "projects" || pageKey === "about") && (
+        <div className="subpage-reveal mt-24 mx-auto w-11/12">
+          <div className="fbp-light text-center uppercase tracking-[0.5rem] sm:tracking-[1rem] text-xs sm:text-sm mb-10">
+            Our Clients
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-8">
+            {CLIENT_LOGOS.map((client) => (
+              <div
+                key={client.src}
+                className="flex h-28 sm:h-32 items-center justify-center rounded-2xl bg-white p-5 shadow-sm"
+              >
+                <img
+                  src={client.src}
+                  alt={client.alt}
+                  className="max-h-16 w-auto object-contain"
+                />
+              </div>
+            ))}
           </div>
         </div>
       )}

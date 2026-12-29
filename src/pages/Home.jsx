@@ -3,7 +3,14 @@ import { useNavigate } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useCursor } from "../context/CursorContext";
-import { EXPERIENCE_IMAGES, FLOATING_QUOTE_IMAGES, PROJECTS } from "../data/siteData";
+import {
+  CLIENT_LOGOS,
+  EXPERIENCE_IMAGES,
+  FLOATING_QUOTE_IMAGES,
+  HERO_OFFICE_IMAGE,
+  PROJECTS,
+  REVEAL_OFFICE_IMAGE,
+} from "../data/siteData";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -38,6 +45,7 @@ export default function Home() {
 
   const serviceRowRefs = useRef([]);
   const projectCardRefs = useRef([]);
+  const clientLogoRefs = useRef([]);
 
   const [newsletterEmail, setNewsletterEmail] = useState("");
   const [newsletterDone, setNewsletterDone] = useState(false);
@@ -75,7 +83,7 @@ export default function Home() {
         }
       );
 
-      // 2. 13 floating images scale(0) -> scale(1) & opacity 0 -> 1
+      // 2. Floating images scale(0) -> scale(1) & opacity 0 -> 1
       floatingImgRefs.current.forEach((el) => {
         if (!el) return;
         gsap.fromTo(
@@ -126,7 +134,7 @@ export default function Home() {
           .to(quote2Ref.current, { opacity: 0, duration: 0.3 });
       }
 
-      // 3. 100vh Video Reveal
+      // 3. 100vh Office Reveal
       if (videoSectionRef.current && videoStickyRef.current && videoElRef.current) {
         gsap.fromTo(
           videoStickyRef.current,
@@ -240,7 +248,7 @@ export default function Home() {
         );
       }
 
-      // 6. Innovations video rows subtle entrance
+      // 6. Services rows subtle entrance
       serviceRowRefs.current.forEach((el) => {
         if (!el) return;
         gsap.fromTo(
@@ -275,6 +283,27 @@ export default function Home() {
             scrollTrigger: {
               trigger: el,
               start: "top 85%",
+              toggleActions: "play none none reverse",
+            },
+          }
+        );
+      });
+
+      // 8. Client logos stagger reveal
+      clientLogoRefs.current.forEach((el, idx) => {
+        if (!el) return;
+        gsap.fromTo(
+          el,
+          { opacity: 0, y: 24 },
+          {
+            opacity: 1,
+            y: 0,
+            duration: 0.65,
+            delay: (idx % 4) * 0.08,
+            ease: "power2.out",
+            scrollTrigger: {
+              trigger: el,
+              start: "top 90%",
               toggleActions: "play none none reverse",
             },
           }
@@ -323,14 +352,14 @@ export default function Home() {
 
         <div className="absolute z-0 h-full sm:h-screen w-full overflow-hidden rounded-b-[4rem] sm:rounded-b-[10rem] brightness-50">
           <img
-            src="https://d10e61ktwxmsiz.cloudfront.net/lander_2025_nofx_ce7ff7ec8b.jpg"
-            alt="BVP Turnkey Projects Hero"
+            src={HERO_OFFICE_IMAGE}
+            alt="BVP Turnkey Projects Corporate Office ODC"
             className="h-full w-full object-cover"
           />
         </div>
       </div>
 
-      {/* 2. 800VH STICKY QUOTES + FLOATING IMAGES */}
+      {/* 2. STICKY QUOTES + FLOATING CORPORATE OFFICE IMAGES */}
       <div ref={quoteSectionRef} className="relative h-[550vh] sm:h-[800vh] w-auto">
         {FLOATING_QUOTE_IMAGES.map((img, idx) => (
           <div
@@ -338,7 +367,12 @@ export default function Home() {
             ref={(el) => (floatingImgRefs.current[idx] = el)}
             className={`z-10 absolute ${img.posClass}`}
           >
-            <img src={img.src} alt="BVP Turnkey Projects Space" loading="lazy" className="w-28 sm:w-48 shadow-sm" />
+            <img
+              src={img.src}
+              alt={img.alt}
+              loading="lazy"
+              className="w-28 sm:w-48 aspect-[3/4] object-cover rounded-lg shadow-md"
+            />
           </div>
         ))}
 
@@ -350,7 +384,7 @@ export default function Home() {
                 className="sticky top-1/2 z-30 ml-auto mr-auto w-11/12 -translate-y-1/2 transform px-4 sm:w-1/2"
               >
                 <div className="fbp-medium z-30 ml-auto mr-auto w-full text-center text-2xl uppercase sm:text-4xl md:text-5xl">
-                  “Built for enterprise IT &amp; commercial campuses like Wipro, Infosys, and Accenture."
+                  “End-to-end IT &amp; commercial office spaces—built on time, on budget, and without compromise."
                 </div>
                 <div className="fdp-light w-full text-center text-xs sm:text-xl mt-2">
                   - BVP Turnkey Projects Pvt Ltd • Madhapur, Hyderabad
@@ -373,7 +407,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 3. 100VH VIDEO REVEAL */}
+      {/* 3. 100VH OFFICE ARCHITECTURE REVEAL */}
       <div ref={videoSectionRef} style={{ height: "100vh" }}>
         <div
           ref={videoStickyRef}
@@ -385,21 +419,18 @@ export default function Home() {
             borderTopRightRadius: "900px",
           }}
         >
-          <div className="z-10">
-            <video
+          <div className="z-10 w-full">
+            <img
               ref={videoElRef}
               className="h-screen w-screen object-cover"
-              autoPlay
-              muted
-              loop
-              playsInline
-              src="https://d10e61ktwxmsiz.cloudfront.net/Sequence_01_1_f7eadefc18.mp4"
+              src={REVEAL_OFFICE_IMAGE}
+              alt="Corporate Office Conference Room & ODC Floor"
             />
           </div>
         </div>
       </div>
 
-      {/* 4. EXPERIENCE SECTION */}
+      {/* 4. TURNKEY EXECUTION SECTION */}
       <div ref={expSectionRef} className="relative w-auto">
         {EXPERIENCE_IMAGES.map((img, idx) => (
           <div
@@ -413,7 +444,12 @@ export default function Home() {
               navigate("/gallery");
             }}
           >
-            <img src={img.src} alt="Workplace Interior" loading="lazy" className="w-full cursor-none" />
+            <img
+              src={img.src}
+              alt={img.alt}
+              loading="lazy"
+              className="w-full aspect-[3/4] object-cover rounded-lg cursor-none shadow-sm"
+            />
           </div>
         ))}
 
@@ -433,13 +469,13 @@ export default function Home() {
                 Exclusively focused on{" "}
                 <span className="fdp-light-italic">IT &amp; commercial projects</span>,{" "}
                 <span className="fdp-light-italic">BVP Turnkey Projects Pvt Ltd</span> delivers
-                enterprise-grade office renovations and corporate interiors for leading tech
-                campuses like Wipro, Infosys, and Accenture.
+                enterprise-grade office renovations, ODCs, conference rooms, cafeterias, and
+                corporate interiors.
               </div>
               <br />
               <div>
                 From <span className="fdp-light-italic">space planning &amp; design</span> to
-                acoustic partitions, MEP, lighting, workstations, and precision{" "}
+                acoustic partitions, commercial flooring, false ceilings, MEP, and precision{" "}
                 <span className="fdp-light-italic">execution</span>—every detail is engineered for
                 scale.
               </div>
@@ -453,7 +489,7 @@ export default function Home() {
             <div className="h-[220px] sm:h-[300px] w-full relative overflow-hidden">
               <div
                 ref={kimDoorRef}
-                className="hide-cursor absolute right-0 w-9/12 sm:w-auto max-w-[650px]"
+                className="hide-cursor absolute right-0 w-9/12 sm:w-auto max-w-[600px]"
                 onMouseEnter={() => setCursorActive(true)}
                 onMouseLeave={() => setCursorActive(false)}
                 onClick={() => {
@@ -462,10 +498,10 @@ export default function Home() {
                 }}
               >
                 <img
-                  src="https://d10e61ktwxmsiz.cloudfront.net/kim_door_crop_30830ab3a6.jpg"
-                  alt="BVP Turnkey Projects Studio"
+                  src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80"
+                  alt="BVP Turnkey Projects IT Workspace"
                   loading="lazy"
-                  className="w-full h-auto"
+                  className="w-full h-auto rounded-l-xl object-cover"
                 />
               </div>
             </div>
@@ -482,7 +518,7 @@ export default function Home() {
           className="flex h-full w-full flex-col items-center justify-center bg-cover bg-center saturate-100"
           style={{
             backgroundImage:
-              "url('https://d10e61ktwxmsiz.cloudfront.net/wood_texture_ecbe1c11f1.jpg')",
+              "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://images.unsplash.com/photo-1600508774634-4e11d34730e2?auto=format&fit=crop&w=1600&q=80')",
           }}
         >
           <div className="flex h-full items-center justify-center w-full relative">
@@ -506,10 +542,10 @@ export default function Home() {
                 className="w-6/12 sm:w-5/12 lg:w-3/12 z-50 cursor-none"
               >
                 <img
-                  src="https://d10e61ktwxmsiz.cloudfront.net/office_walking_96529cd01c.jpg"
-                  alt="BVP Turnkey Projects Office"
+                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+                  alt="BVP Turnkey Projects Office ODC"
                   loading="lazy"
-                  className="pointer-events-none w-full"
+                  className="pointer-events-none w-full aspect-[3/4] object-cover rounded-lg shadow-xl"
                 />
               </div>
             </div>
@@ -517,7 +553,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 6. SERVICES / INNOVATIONS SECTION */}
+      {/* 6. TURNKEY SERVICES SECTION */}
       <div className="flex min-h-screen flex-col items-center justify-center overflow-hidden">
         <div className="fbp-light py-16 sm:py-24 uppercase tracking-[0.5rem] sm:tracking-[1rem] md:py-36 text-sm sm:text-base">
           Turnkey Services
@@ -576,13 +612,11 @@ export default function Home() {
                     navigate("/innovations");
                   }}
                 >
-                  <video
-                    src="https://d10e61ktwxmsiz.cloudfront.net/Nowita_Small_1_Muted_2b1f56bfab.mp4"
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    className="w-full"
+                  <img
+                    src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
+                    alt="End-to-End Office Renovation & ODC"
+                    loading="lazy"
+                    className="w-full aspect-video object-cover rounded-xl"
                   />
                 </div>
               </div>
@@ -602,22 +636,18 @@ export default function Home() {
                     navigate("/innovations");
                   }}
                 >
-                  <video
-                    src="https://d10e61ktwxmsiz.cloudfront.net/Nowita_Small_2_muted_89126b6638.mp4"
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    className="w-full"
+                  <img
+                    src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=80"
+                    alt="Office Interiors, Pantry & Cafeteria"
+                    loading="lazy"
+                    className="w-full aspect-video object-cover rounded-xl"
                   />
                 </div>
                 <div className="flex items-start justify-center w-full md:w-1/2 p-6 sm:p-12">
                   <div className="fdp-light mr-4 hidden rounded-full px-2 py-1 text-xl xl:block">
                     II.
                   </div>
-                  <div className="text-center xl:text-left uppercase">
-                    Office Interiors
-                  </div>
+                  <div className="text-center xl:text-left uppercase">Office Interiors</div>
                 </div>
               </div>
             </div>
@@ -644,13 +674,11 @@ export default function Home() {
                     navigate("/innovations");
                   }}
                 >
-                  <video
-                    src="https://d10e61ktwxmsiz.cloudfront.net/Nowita_Small_3_muted_613938aaad.mp4"
-                    className="object-cover w-full"
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
+                  <img
+                    src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80"
+                    alt="Space Planning, Ceiling & Flooring Execution"
+                    loading="lazy"
+                    className="w-full aspect-video object-cover rounded-xl"
                   />
                 </div>
               </div>
@@ -667,7 +695,7 @@ export default function Home() {
         <div
           style={{
             backgroundImage:
-              "url('https://d10e61ktwxmsiz.cloudfront.net/green_grass_6cb33826ec.jpg')",
+              "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1600&q=80')",
           }}
           className="flex h-full w-full flex-col items-center justify-center bg-cover bg-center saturate-100"
         >
@@ -692,10 +720,10 @@ export default function Home() {
                 className="w-6/12 sm:w-5/12 lg:w-3/12 z-30 cursor-none"
               >
                 <img
-                  src="https://d10e61ktwxmsiz.cloudfront.net/wilson_avee_ef3bd57b76.jpg"
-                  alt="BVP Turnkey Projects"
+                  src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80"
+                  alt="Corporate Conference Room Project"
                   loading="lazy"
-                  className="pointer-events-none w-full"
+                  className="pointer-events-none w-full aspect-[3/4] object-cover rounded-lg shadow-xl"
                 />
               </div>
             </div>
@@ -703,7 +731,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 8. SELECTED WORKS */}
+      {/* 8. TURNKEY EXPERTISE CARDS */}
       <div>
         <div className="fbp-light my-20 sm:my-36 text-center uppercase tracking-[0.5rem] sm:tracking-[1rem] text-sm sm:text-base">
           Turnkey Expertise
@@ -762,7 +790,35 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 9. NEWSLETTER */}
+      {/* 9. OUR CLIENTS (LOGOS FROM BVP INFRA) */}
+      <div className="mt-24 sm:mt-36 mx-auto w-11/12">
+        <div className="fbp-light my-12 sm:my-20 text-center uppercase tracking-[0.5rem] sm:tracking-[1rem] text-sm sm:text-base">
+          Our Clients
+        </div>
+        <div className="fbp-light mx-auto text-center text-3xl sm:text-5xl md:text-6xl mb-12 sm:mb-16">
+          Trusted by Leading <br />
+          <span className="fdp-light-italic">IT &amp; Corporate Organizations</span>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-8">
+          {CLIENT_LOGOS.map((client, idx) => (
+            <div
+              key={client.src}
+              ref={(el) => (clientLogoRefs.current[idx] = el)}
+              className="flex h-28 sm:h-36 items-center justify-center rounded-2xl bg-white p-5 sm:p-6 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-md"
+            >
+              <img
+                src={client.src}
+                alt={client.alt}
+                loading="lazy"
+                className="max-h-16 sm:max-h-20 w-auto object-contain"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* 10. NEWSLETTER */}
       <div className="mt-20 sm:mt-36 bg-[#2A3923] py-12 text-white">
         <div className="fbp-light my-8 sm:my-12 text-center uppercase tracking-[0.5rem] sm:tracking-[1rem] text-sm sm:text-base">
           Newsletter
@@ -773,9 +829,9 @@ export default function Home() {
               Design <span className="fdp-light-italic">smarter</span> offices
             </div>
             <div className="ssp-light mt-4 text-sm sm:text-base">
-              Stay updated with BVP Turnkey Projects—discover corporate office renovation case
-              studies, ergonomic interior concepts, acoustic design ideas, and turnkey build
-              insights from our Hyderabad studio.
+              Stay updated with BVP Turnkey Projects Pvt Ltd—discover IT &amp; commercial office
+              renovation case studies, ODC planning, acoustic ceilings, commercial flooring, and
+              turnkey build insights from our Hyderabad studio.
             </div>
             <div className="ssp-medium mt-8 sm:mt-12">Enter your email:</div>
             <div className="flex flex-col xl:block">
@@ -805,16 +861,16 @@ export default function Home() {
           </div>
           <div className="hidden lg:block mb-12 lg:mb-0 lg:w-4/12">
             <img
-              src="https://d10e61ktwxmsiz.cloudfront.net/board_1_4a29b96b73.jpg"
-              alt="BVP Turnkey Projects Materials"
+              src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
+              alt="BVP Turnkey Projects Materials & Interior"
               loading="lazy"
-              className="mx-auto"
+              className="mx-auto rounded-xl object-cover aspect-square"
             />
           </div>
         </div>
       </div>
 
-      {/* 10. LET'S GET STARTED / CONTACT */}
+      {/* 11. LET'S GET STARTED / CONTACT */}
       <div className="bg-brand-background mb-20 sm:mb-36">
         <div className="flex w-full flex-col items-center justify-center">
           <div className="fbp-light uppercase tracking-[.5rem] my-20 sm:my-36 lg:tracking-[1rem] text-center text-sm sm:text-base">
@@ -824,10 +880,10 @@ export default function Home() {
             <div className="flex h-full sm:w-1/2 w-11/12 items-center justify-center">
               <div className="flex w-full items-center justify-center">
                 <img
-                  src="https://d10e61ktwxmsiz.cloudfront.net/postcard_d887e76a3e.jpg"
-                  alt="BVP Turnkey Projects Contact"
+                  src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80"
+                  alt="BVP Turnkey Projects Corporate Office"
                   loading="lazy"
-                  className="lg:w-8/12 h-full w-full object-contain"
+                  className="lg:w-8/12 h-full w-full object-cover rounded-2xl shadow-md"
                 />
               </div>
             </div>
