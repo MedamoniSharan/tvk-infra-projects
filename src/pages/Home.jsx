@@ -310,12 +310,12 @@ export default function Home() {
           className="z-20 flex h-full w-full flex-col items-center justify-center px-4 text-center text-white"
         >
           <div className="fbp-light text-xs sm:text-xl uppercase tracking-[0.4rem] sm:tracking-[1rem] xl:tracking-[1.5rem] mb-4 sm:mb-2">
-            BVP Turnkey Projects — Hyderabad
+            BVP Turnkey Projects Pvt Ltd
           </div>
           <div className="fbp-medium ml-auto mr-auto w-11/12 text-[9.5vw] uppercase leading-[1.05em] sm:text-6xl sm:leading-[9vw] md:text-7xl lg:text-7xl">
-            End-to-end office
+            IT &amp; Commercial
             <br />
-            renovation <span className="fdp-light-italic lowercase">&amp;</span> corporate
+            office <span className="fdp-light-italic lowercase">renovation &amp;</span>
             <br />
             interiors.
           </div>
@@ -350,10 +350,10 @@ export default function Home() {
                 className="sticky top-1/2 z-30 ml-auto mr-auto w-11/12 -translate-y-1/2 transform px-4 sm:w-1/2"
               >
                 <div className="fbp-medium z-30 ml-auto mr-auto w-full text-center text-2xl uppercase sm:text-4xl md:text-5xl">
-                  “From bare shell to ready-to-move corporate offices—built on time, on budget, and without compromise."
+                  “Built for enterprise IT &amp; commercial campuses like Wipro, Infosys, and Accenture."
                 </div>
                 <div className="fdp-light w-full text-center text-xs sm:text-xl mt-2">
-                  - BVP Turnkey Projects • Madhapur, Hyderabad
+                  - BVP Turnkey Projects Pvt Ltd • Madhapur, Hyderabad
                 </div>
               </div>
             </div>
@@ -430,22 +430,23 @@ export default function Home() {
           <div className="mt-16 sm:mt-24 flex w-full flex-col items-center justify-center">
             <div className="fdp-light w-11/12 indent-4 sm:indent-8 text-xl sm:w-8/12 lg:w-5/12 sm:text-3xl lg:text-5xl">
               <div>
-                As a dedicated{" "}
-                <span className="fdp-light-italic">corporate office design &amp; build</span>{" "}
-                specialist, <span className="fdp-light-italic">BVP Turnkey</span> manages every
-                phase of office renovation and interior fit-outs under a single roof.
+                Exclusively focused on{" "}
+                <span className="fdp-light-italic">IT &amp; commercial projects</span>,{" "}
+                <span className="fdp-light-italic">BVP Turnkey Projects Pvt Ltd</span> delivers
+                enterprise-grade office renovations and corporate interiors for leading tech
+                campuses like Wipro, Infosys, and Accenture.
               </div>
               <br />
               <div>
-                From <span className="fdp-light-italic">space planning</span> and{" "}
-                <span className="fdp-light-italic">3D interior concepts</span> to civil works,
-                acoustic partitions, MEP, lighting, and custom joinery—we deliver precision without
-                multi-vendor friction.
+                From <span className="fdp-light-italic">space planning &amp; design</span> to
+                acoustic partitions, MEP, lighting, workstations, and precision{" "}
+                <span className="fdp-light-italic">execution</span>—every detail is engineered for
+                scale.
               </div>
               <br />
               <div className="mb-12">
-                At BVP Turnkey Projects, we transform workspaces into high-performance offices where
-                teams<span className="fdp-light-italic"> thrive</span>."
+                Single-point accountability from concept to handover—where modern IT workplaces
+                <span className="fdp-light-italic"> perform</span>."
               </div>
             </div>
 
@@ -524,8 +525,8 @@ export default function Home() {
 
         <div className="flex min-h-screen flex-col justify-center w-full">
           <div className="fbp-light mx-auto text-center text-3xl sm:text-5xl md:text-7xl px-4">
-            <div>End-to-End Office </div>
-            <div className="fdp-light-italic">Design &amp; Build</div>
+            <div>IT &amp; Commercial </div>
+            <div className="fdp-light-italic">Turnkey Works</div>
           </div>
 
           <div
@@ -538,16 +539,17 @@ export default function Home() {
           </div>
 
           <div className="fdp-light mx-auto w-11/12 indent-4 sm:indent-8 text-xl sm:w-8/12 sm:pt-24 sm:text-3xl md:w-8/12 lg:text-5xl">
-            BVP Turnkey specializes in{" "}
-            <span className="fdp-light-italic">corporate office interiors</span> and{" "}
-            <span className="fdp-light-italic">end-to-end office renovation</span> across
-            Hyderabad.
+            BVP Turnkey Projects Pvt Ltd specializes exclusively in{" "}
+            <span className="fdp-light-italic">IT &amp; commercial office interiors</span> and{" "}
+            <span className="fdp-light-italic">end-to-end office renovation</span>.
             <br />
             <br />
             <div className="indent-4 sm:indent-8">
-              One dedicated partner for{" "}
-              <span className="fdp-light-italic">design, civil, MEP, furniture</span>, and{" "}
-              <span className="fdp-light-italic">on-time handover</span>.
+              Complete{" "}
+              <span className="fdp-light-italic">
+                turnkey projects, space planning, design, and execution
+              </span>{" "}
+              built for enterprise scale.
             </div>
           </div>
 
@@ -562,7 +564,7 @@ export default function Home() {
                     I.
                   </div>
                   <div className="uppercase text-center xl:text-left">
-                    Corporate Office Interiors
+                    End-to-End Office Renovation
                   </div>
                 </div>
                 <div
@@ -614,7 +616,7 @@ export default function Home() {
                     II.
                   </div>
                   <div className="text-center xl:text-left uppercase">
-                    End-to-End Office Renovation
+                    Office Interiors
                   </div>
                 </div>
               </div>
@@ -630,7 +632,7 @@ export default function Home() {
                     III.
                   </div>
                   <div className="text-center uppercase xl:text-left">
-                    Design &amp; Build Turnkey
+                    Space Planning, Design &amp; Execution
                   </div>
                 </div>
                 <div
@@ -789,7 +791,7 @@ export default function Home() {
                     value={newsletterEmail}
                     onChange={(e) => setNewsletterEmail(e.target.value)}
                     className="w-full p-3 text-black xl:mr-12 xl:w-6/12 outline-none"
-                    placeholder="ex: info@bvpinfra.co.in"
+                    placeholder="ex: info@bvp-turnkey.com"
                   />
                   <button
                     className="mx-auto mt-5 py-3 xl:py-0 xl:mt-12 xl:h-24 xl:w-24 w-full rounded-md xl:rounded-full outline hover:bg-white hover:text-black hover:outline-none transition-colors"
@@ -890,7 +892,7 @@ export default function Home() {
                           setContactForm({ ...contactForm, agreed: e.target.checked })
                         }
                       />
-                      <div className="pl-2">I agree to be contacted by BVP Turnkey Projects</div>
+                      <div className="pl-2">I agree to be contacted by BVP Turnkey Projects Pvt Ltd</div>
                     </label>
                     <div>
                       <button

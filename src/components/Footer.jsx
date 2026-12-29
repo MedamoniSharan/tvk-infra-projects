@@ -14,7 +14,7 @@ export default function Footer() {
             />
           </div>
           <div className="fbp-light uppercase tracking-widest text-xl sm:text-3xl lg:text-5xl">
-            End-to-End Office Renovation, 🌇 <br /> Corporate Interiors in Hyderabad 🏢
+            IT &amp; Commercial Office Interiors, 🌇 <br /> End-to-End Turnkey Execution 🏢
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 my-10 sm:my-12">
@@ -53,22 +53,22 @@ export default function Footer() {
               <br />
               <div className="fdp-light tracking-widest">
                 <a
+                  href="https://bvp-turnkey.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:opacity-75 transition-opacity"
+                >
+                  bvp-turnkey.com
+                </a>
+              </div>
+              <div className="fdp-light tracking-widest">
+                <a
                   href="https://www.facebook.com/BVPInfraHyderabad/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:opacity-75 transition-opacity"
                 >
                   Facebook
-                </a>
-              </div>
-              <div className="fdp-light tracking-widest">
-                <a
-                  href="https://bvpinfra.co.in/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:opacity-75 transition-opacity"
-                >
-                  Instagram
                 </a>
               </div>
             </div>
@@ -81,7 +81,6 @@ export default function Footer() {
                 <div>Luminous Spaces 1st Floor,</div>
                 <div>Serenity Square, Madhapur Village,</div>
                 <div>Hyderabad, Telangana, India - 500081</div>
-                <div className="mt-2 text-sm opacity-80">GSTIN: 36ABBFB8138N1Z3</div>
               </div>
             </div>
 
@@ -89,29 +88,29 @@ export default function Footer() {
               <div className="fdp-black uppercase tracking-wider">Contact</div>
               <br />
               <div className="fdp-light tracking-widest">
-                <a href="mailto:info@bvpinfra.co.in" className="hover:opacity-75 transition-opacity">
-                  info@bvpinfra.co.in
+                <a href="mailto:info@bvp-turnkey.com" className="hover:opacity-75 transition-opacity">
+                  info@bvp-turnkey.com
                 </a>
               </div>
               <div className="fdp-light tracking-widest break-all sm:break-normal">
                 <a
-                  href="mailto:vinod.bodrathi@bvpinfra.co.in"
+                  href="mailto:Vinod.kumar@bvp-turnkey.com"
                   className="hover:opacity-75 transition-opacity"
                 >
-                  vinod.bodrathi@bvpinfra.co.in
+                  Vinod.kumar@bvp-turnkey.com
                 </a>
               </div>
               <div className="fdp-light tracking-widest mt-1">
-                <a href="tel:+919392180518" className="hover:opacity-75 transition-opacity">
-                  +91 93921 80518
+                <a href="tel:+919347653435" className="hover:opacity-75 transition-opacity">
+                  +91 93476 53435
                 </a>
               </div>
             </div>
           </div>
 
-          <div className="fbp-light tracking-widest">© BVP TURNKEY PROJECTS 2026</div>
+          <div className="fbp-light tracking-widest">© BVP TURNKEY PROJECTS PVT LTD 2026</div>
           <div className="fbp-light tracking-widest text-sm mt-12">
-            BVP Turnkey Projects — Corporate Office Design &amp; Build
+            BVP Turnkey Projects Pvt Ltd — IT &amp; Commercial Office Design, Renovation &amp; Execution
           </div>
         </div>
       </div>

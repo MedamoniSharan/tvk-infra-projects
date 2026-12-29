@@ -6,46 +6,46 @@ import { EXPERIENCE_IMAGES, FLOATING_QUOTE_IMAGES, PROJECTS } from "../data/site
 
 const PAGE_COPY = {
   projects: {
-    eyebrow: "Portfolio",
-    title: "Selected Works",
-    italic: "Office Design & Build",
+    eyebrow: "IT & Commercial Portfolio",
+    title: "Turnkey Projects",
+    italic: "IT & Corporate Offices",
     description:
-      "BVP Turnkey Projects delivers end-to-end corporate office renovation and interior fit-outs across Hyderabad.",
+      "BVP Turnkey Projects Pvt Ltd executes IT and commercial office projects (like Wipro, Infosys, Accenture)—delivering end-to-end renovation and corporate interiors.",
   },
   innovations: {
-    eyebrow: "Turnkey Services",
+    eyebrow: "Turnkey Works",
     title: "End-to-End Office",
     italic: "Renovation & Interiors",
     description:
-      "From bare-shell planning, civil works, and MEP to custom joinery, acoustic cabins, lighting, and turnkey handover.",
+      "Turnkey Projects, End-to-End Office Renovation, Office Interiors, Space Planning & Design, and Execution for IT & commercial workspaces.",
   },
   gallery: {
     eyebrow: "Gallery",
-    title: "Corporate Interiors",
-    italic: "Built to Inspire",
+    title: "IT & Commercial Interiors",
+    italic: "Engineered for Scale",
     description:
-      "Explore modern workstations, executive suites, boardrooms, and collaborative lounges crafted by BVP Turnkey Projects.",
+      "Explore corporate workstations, executive cabins, boardrooms, and enterprise tech offices executed by BVP Turnkey Projects Pvt Ltd.",
   },
   press: {
-    eyebrow: "Interiors",
-    title: "Design & Build",
-    italic: "Single-Point Execution",
+    eyebrow: "Space Planning & Design",
+    title: "Design & Execution",
+    italic: "IT & Commercial Only",
     description:
-      "Seamless coordination across architecture, interiors, electrical, HVAC, and modular furniture—delivered on schedule.",
+      "Specialized exclusively in IT and commercial office environments—combining ergonomic space planning, design, MEP, and turnkey execution.",
   },
   about: {
     eyebrow: "About Us",
-    title: "BVP Turnkey Projects",
-    italic: "Corporate Office Design & Build",
+    title: "BVP Turnkey Projects Pvt Ltd",
+    italic: "IT & Commercial Design-Build",
     description:
-      "BVP Turnkey Projects specializes in end-to-end office renovation works and corporate interiors—delivering seamless design, execution, and handover.",
+      "BVP Turnkey Projects Pvt Ltd is dedicated exclusively to IT & commercial projects—delivering end-to-end office renovation, office interiors, space planning, design, and execution.",
   },
   contact: {
     eyebrow: "Let's Get Started",
     title: "Contact BVP Turnkey",
     italic: "Hyderabad Studio",
     description:
-      "1-98/G/38, Plot No. 37 & 38, Luminous Spaces 1st Floor, Serenity Square, Madhapur Village, Hyderabad, Telangana 500081 • +91 93921 80518 • info@bvpinfra.co.in",
+      "1-98/G/38, Plot No. 37 & 38, Luminous Spaces 1st Floor, Serenity Square, Madhapur Village, Hyderabad, Telangana 500081 • +91 93476 53435 • info@bvp-turnkey.com • Vinod.kumar@bvp-turnkey.com",
   },
 };
 
