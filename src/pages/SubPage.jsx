@@ -4,8 +4,7 @@ import gsap from "gsap";
 import { useCursor } from "../context/CursorContext";
 import {
   CLIENT_LOGOS,
-  EXPERIENCE_IMAGES,
-  FLOATING_QUOTE_IMAGES,
+  GALLERY_IMAGES,
   HERO_OFFICE_IMAGE,
   PROJECTS,
 } from "../data/siteData";
@@ -112,14 +111,14 @@ export default function SubPage({ pageKey }) {
 
       {pageKey === "gallery" && (
         <div className="mx-auto w-11/12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {[...EXPERIENCE_IMAGES, ...FLOATING_QUOTE_IMAGES].map((img, i) => (
+          {GALLERY_IMAGES.map((img, i) => (
             <div key={i} className="subpage-reveal overflow-hidden rounded-2xl">
               <img
                 src={img.src}
                 alt={img.alt}
                 onMouseEnter={() => setCursorActive(true)}
                 onMouseLeave={() => setCursorActive(false)}
-                className="w-full aspect-[3/4] object-cover cursor-none hover:scale-105 transition-transform duration-700"
+                className="w-full aspect-[4/3] object-cover cursor-none hover:scale-105 transition-transform duration-700"
               />
             </div>
           ))}
@@ -135,10 +134,10 @@ export default function SubPage({ pageKey }) {
             <img
               src={
                 pageKey === "about"
-                  ? "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+                  ? "/projects/project-04.jpg"
                   : pageKey === "contact"
                   ? HERO_OFFICE_IMAGE
-                  : "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
+                  : "/projects/project-02.jpg"
               }
               alt={meta.title}
               className="w-full rounded-2xl object-cover shadow-md aspect-[4/3]"

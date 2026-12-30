@@ -1,89 +1,105 @@
-export const HERO_OFFICE_IMAGE =
-  "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80";
+export const HERO_OFFICE_IMAGE = "/projects/project-08.jpg";
 
-export const REVEAL_OFFICE_IMAGE =
-  "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1920&q=80";
+export const REVEAL_OFFICE_IMAGE = "/projects/project-05.jpg";
 
 export const FLOATING_QUOTE_IMAGES = [
   {
-    src: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80",
-    alt: "Corporate Office ODC Workstations",
+    src: "/projects/project-01.jpg",
+    alt: "Executive Lounge & Reception Suite",
     posClass: "left-6 sm:left-12 top-[6%]",
   },
   {
-    src: "https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=800&q=80",
-    alt: "Executive Conference Room",
+    src: "/projects/project-04.jpg",
+    alt: "Corporate Boardroom & Acoustic Ceiling",
     posClass: "right-6 sm:right-[14vw] top-[26%]",
   },
   {
-    src: "https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80",
-    alt: "Office Pantry and Cafeteria Lounge",
+    src: "/projects/project-02.jpg",
+    alt: "Biophilic Atrium & Floating Staircase",
     posClass: "left-6 sm:left-[12vw] top-[48%]",
   },
   {
-    src: "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=800&q=80",
-    alt: "Commercial Flooring and Acoustic Ceiling",
+    src: "/projects/project-09.jpg",
+    alt: "Tiered Auditorium & Acoustic Baffles",
     posClass: "right-6 sm:right-[10vw] top-[70%]",
   },
   {
-    src: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
-    alt: "IT Delivery Center Interior",
+    src: "/projects/project-10.jpg",
+    alt: "Commercial Facade & Slatted Wood Ceiling",
     posClass: "left-6 sm:left-[14vw] top-[88%]",
   },
 ];
 
 export const EXPERIENCE_IMAGES = [
   {
-    src: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
-    alt: "Corporate Conference Room",
+    src: "/projects/project-03.jpg",
+    alt: "Architectural Staircase & Skylight",
     wrapperClass: "absolute right-0 top-12 hidden w-2/12 max-w-[15%] xl:block",
   },
   {
-    src: "https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=800&q=80",
-    alt: "Office ODC & Ceiling Lighting",
+    src: "/projects/project-06.jpg",
+    alt: "Commercial Video Wall & Carpet Flooring",
     wrapperClass: "absolute left-6 top-1/4 hidden w-2/12 max-w-sm lg:block lg:top-1/4",
   },
   {
-    src: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80",
-    alt: "Office Cafeteria & Pantry Seating",
+    src: "/projects/project-11.jpg",
+    alt: "Modern Commercial Facade & Soffit Ceiling",
     wrapperClass: "absolute right-12 top-[40%] hidden w-2/12 sm:block",
   },
   {
-    src: "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&w=800&q=80",
-    alt: "Commercial Flooring & Workstations",
+    src: "/projects/project-13.jpg",
+    alt: "Granite Entrance Flooring & Wood Ceiling",
     wrapperClass: "absolute left-4 top-[65%] hidden w-2/12 sm:block",
   },
 ];
 
 export const PROJECTS = [
   {
-    id: "odc",
-    title: "Office ODC",
-    subtitle: "Open Delivery Centers & Modular Workstations",
-    image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80",
+    id: "conference",
+    title: "Conference",
+    subtitle: "Executive Boardrooms & Acoustic Suites",
+    image: "/projects/project-07.jpg",
     location: "Madhapur, Hyderabad",
   },
   {
-    id: "conference",
-    title: "Conference",
-    subtitle: "Acoustic Boardrooms & Glass Meeting Suites",
-    image: "https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=1200&q=80",
+    id: "auditorium",
+    title: "Auditorium",
+    subtitle: "Tiered Training Halls & Circular Ceiling Baffles",
+    image: "/projects/project-14.jpg",
     location: "HITEC City, Hyderabad",
   },
   {
-    id: "cafeteria",
-    title: "Cafeteria",
-    subtitle: "Corporate Pantry & Breakout Dining Spaces",
-    image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=80",
+    id: "interiors",
+    title: "Interiors",
+    subtitle: "Executive Lounges, Atriums & Staircases",
+    image: "/projects/project-02.jpg",
     location: "Gachibowli, Hyderabad",
   },
   {
     id: "ceiling-floor",
     title: "Ceiling & Floor",
-    subtitle: "False Ceilings, Baffles & Commercial Carpet Flooring",
-    image: "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80",
+    subtitle: "Commercial Facades, Soffit Ceilings & Flooring",
+    image: "/projects/project-12.jpg",
     location: "Hyderabad, Telangana",
   },
+];
+
+export const GALLERY_IMAGES = [
+  { src: "/projects/project-01.jpg", alt: "Executive Lounge & Reception Suite" },
+  { src: "/projects/project-02.jpg", alt: "Indoor Atrium & Floating Staircase" },
+  { src: "/projects/project-03.jpg", alt: "Architectural Timber Staircase" },
+  { src: "/projects/project-04.jpg", alt: "U-Shaped Corporate Boardroom" },
+  { src: "/projects/project-05.jpg", alt: "Executive Conference Hall" },
+  { src: "/projects/project-06.jpg", alt: "AV Video Wall & Carpet Flooring" },
+  { src: "/projects/project-07.jpg", alt: "Acoustic Boardroom Interior" },
+  { src: "/projects/project-08.jpg", alt: "Corporate Auditorium & Baffle Ceiling" },
+  { src: "/projects/project-09.jpg", alt: "Tiered Seminar Hall & Acoustic Walls" },
+  { src: "/projects/project-10.jpg", alt: "Commercial Building Exterior & Soffit" },
+  { src: "/projects/project-11.jpg", alt: "Modern Glass & Wood Ceiling Facade" },
+  { src: "/projects/project-12.jpg", alt: "Architectural Glass Block Facade" },
+  { src: "/projects/project-13.jpg", alt: "Granite Porch Flooring & Wood Ceiling" },
+  { src: "/projects/project-14.jpg", alt: "Training Auditorium & Carpet Flooring" },
+  { src: "/projects/project-15.jpg", alt: "Full Auditorium with LED Display Wall" },
 ];
 
 export const CLIENT_LOGOS = [

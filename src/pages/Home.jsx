@@ -498,8 +498,8 @@ export default function Home() {
                 }}
               >
                 <img
-                  src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80"
-                  alt="BVP Turnkey Projects IT Workspace"
+                  src="/projects/project-15.jpg"
+                  alt="BVP Turnkey Projects Auditorium & LED Wall"
                   loading="lazy"
                   className="w-full h-auto rounded-l-xl object-cover"
                 />
@@ -518,7 +518,7 @@ export default function Home() {
           className="flex h-full w-full flex-col items-center justify-center bg-cover bg-center saturate-100"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://images.unsplash.com/photo-1600508774634-4e11d34730e2?auto=format&fit=crop&w=1600&q=80')",
+              "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('/projects/project-09.jpg')",
           }}
         >
           <div className="flex h-full items-center justify-center w-full relative">
@@ -542,8 +542,8 @@ export default function Home() {
                 className="w-6/12 sm:w-5/12 lg:w-3/12 z-50 cursor-none"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
-                  alt="BVP Turnkey Projects Office ODC"
+                  src="/projects/project-03.jpg"
+                  alt="BVP Turnkey Projects Interior"
                   loading="lazy"
                   className="pointer-events-none w-full aspect-[3/4] object-cover rounded-lg shadow-xl"
                 />
@@ -613,8 +613,8 @@ export default function Home() {
                   }}
                 >
                   <img
-                    src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
-                    alt="End-to-End Office Renovation & ODC"
+                    src="/projects/project-04.jpg"
+                    alt="End-to-End Office Renovation & Boardroom"
                     loading="lazy"
                     className="w-full aspect-video object-cover rounded-xl"
                   />
@@ -637,8 +637,8 @@ export default function Home() {
                   }}
                 >
                   <img
-                    src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=80"
-                    alt="Office Interiors, Pantry & Cafeteria"
+                    src="/projects/project-01.jpg"
+                    alt="Corporate Office Interiors & Lounge"
                     loading="lazy"
                     className="w-full aspect-video object-cover rounded-xl"
                   />
@@ -675,7 +675,7 @@ export default function Home() {
                   }}
                 >
                   <img
-                    src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80"
+                    src="/projects/project-15.jpg"
                     alt="Space Planning, Ceiling & Flooring Execution"
                     loading="lazy"
                     className="w-full aspect-video object-cover rounded-xl"
@@ -695,7 +695,7 @@ export default function Home() {
         <div
           style={{
             backgroundImage:
-              "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1600&q=80')",
+              "linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('/projects/project-10.jpg')",
           }}
           className="flex h-full w-full flex-col items-center justify-center bg-cover bg-center saturate-100"
         >
@@ -720,8 +720,8 @@ export default function Home() {
                 className="w-6/12 sm:w-5/12 lg:w-3/12 z-30 cursor-none"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80"
-                  alt="Corporate Conference Room Project"
+                  src="/projects/project-13.jpg"
+                  alt="BVP Turnkey Projects Facade & Flooring"
                   loading="lazy"
                   className="pointer-events-none w-full aspect-[3/4] object-cover rounded-lg shadow-xl"
                 />
@@ -861,8 +861,8 @@ export default function Home() {
           </div>
           <div className="hidden lg:block mb-12 lg:mb-0 lg:w-4/12">
             <img
-              src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
-              alt="BVP Turnkey Projects Materials & Interior"
+              src="/projects/project-06.jpg"
+              alt="BVP Turnkey Projects AV & Flooring"
               loading="lazy"
               className="mx-auto rounded-xl object-cover aspect-square"
             />
@@ -880,7 +880,7 @@ export default function Home() {
             <div className="flex h-full sm:w-1/2 w-11/12 items-center justify-center">
               <div className="flex w-full items-center justify-center">
                 <img
-                  src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80"
+                  src="/projects/project-11.jpg"
                   alt="BVP Turnkey Projects Corporate Office"
                   loading="lazy"
                   className="lg:w-8/12 h-full w-full object-cover rounded-2xl shadow-md"
